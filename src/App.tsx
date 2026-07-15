@@ -269,15 +269,11 @@ const modelBadges = [
   { id: 'Veo', vendor: 'Google', color: '#ca8a04', logoUrl: 'https://cdn.simpleicons.org/google/4285F4' },
 ]
 
-const imageCategories = ['All', 'Weekly Picks', 'Ecommerce Product', 'AI Model', 'Design Graphic', 'Graphic Design', 'Anime & Game', 'Illustration Style']
-const videoCategories = ['All', 'Product Ad', 'First/Last Frame', 'Digital Human', 'Voice Clip', 'Story Short', 'Shot Script']
-const inspirationCategories = ['All', 'Brand Poster', 'Social Content', 'Visual Packaging', 'Ecommerce Homepage', 'Overseas Campaign', 'Character Inspiration']
-
 const starterFeed: FeedItem[] = [
   {
     id: 'feed-1',
-    title: '鎶よ偆浜у搧鐢靛晢涓诲浘',
-    subtitle: '鏇挎崲浜у搧鍗冲彲澶嶇敤鐗堝紡',
+    title: '护肤产品电商主图',
+    subtitle: '替换产品即可复用版式',
     mode: 'image',
     model: 'Seedream',
     ratio: '3:4',
@@ -285,7 +281,7 @@ const starterFeed: FeedItem[] = [
     category: 'Ecommerce Product',
     prompt: 'Luxury skincare bottle on reflective stone with clean beauty lighting and premium layout.',
     coverUrl: 'https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=900&q=80',
-    tags: ['鐢靛晢', '浜у搧', '娴锋姤'],
+    tags: ['电商', '产品', '海报'],
     creatorId: featuredCreators.luna.id,
     creatorName: featuredCreators.luna.name,
     creatorAvatar: featuredCreators.luna.avatar,
@@ -294,16 +290,16 @@ const starterFeed: FeedItem[] = [
   },
   {
     id: 'feed-2',
-    title: '鏃跺皻濂宠 AI 妯＄壒',
+    title: '时尚女装 AI 模特',
     subtitle: 'Works well for replacing apparel and copy',
     mode: 'image',
     model: 'Image2',
     ratio: '3:4',
     board: 'image',
-    category: 'AI 妯＄壒',
+    category: 'AI 模特',
     prompt: 'Editorial fashion model in daylight studio, clean pose, premium apparel campaign.',
     coverUrl: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80',
-    tags: ['妯＄壒', '鏈嶈', '鍝佺墝'],
+    tags: ['模特', '服装', '品牌'],
     creatorId: featuredCreators.marco.id,
     creatorName: featuredCreators.marco.name,
     creatorAvatar: featuredCreators.marco.avatar,
@@ -312,16 +308,16 @@ const starterFeed: FeedItem[] = [
   },
   {
     id: 'feed-3',
-    title: '娼祦娓告垙娴锋姤',
-    subtitle: '瑙掕壊鍜屾爣棰樺彲缁х画浜屽垱',
+    title: '潮流游戏海报',
+    subtitle: '角色和标题可继续二创',
     mode: 'image',
     model: 'Nano Banana',
     ratio: '3:4',
     board: 'image',
-    category: '鍔ㄦ极娓告垙',
+    category: '动漫游戏',
     prompt: 'Stylized cyberpunk hero poster with neon accents and layered typography.',
     coverUrl: 'https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=80',
-    tags: ['娓告垙', '娴锋姤', '闇撹櫣'],
+    tags: ['游戏', '海报', '霓虹'],
     creatorId: featuredCreators.luna.id,
     creatorName: featuredCreators.luna.name,
     creatorAvatar: featuredCreators.luna.avatar,
@@ -330,16 +326,16 @@ const starterFeed: FeedItem[] = [
   },
   {
     id: 'feed-4',
-    title: '楗枡骞垮憡鐭墖灏侀潰',
-    subtitle: '瑙嗛鐜╂硶妯℃澘',
+    title: '饮料广告短片封面',
+    subtitle: '视频玩法模板',
     mode: 'video',
     model: 'SeeDance 2.0 Pro',
     ratio: '3:4',
     board: 'video',
-    category: '鍟嗗搧骞垮憡',
+    category: '商品广告',
     prompt: 'Sparkling drink can on ice, cinematic splash, fast premium reveal.',
     coverUrl: 'https://images.unsplash.com/photo-1543253687-c931c8e01820?auto=format&fit=crop&w=900&q=80',
-    tags: ['瑙嗛', '楗枡', '骞垮憡'],
+    tags: ['视频', '饮料', '广告'],
     creatorId: featuredCreators.yuna.id,
     creatorName: featuredCreators.yuna.name,
     creatorAvatar: featuredCreators.yuna.avatar,
@@ -349,7 +345,7 @@ const starterFeed: FeedItem[] = [
   {
     id: 'feed-5',
     title: 'Digital human talking template',
-    subtitle: '閫傚悎鍝佺墝鐩存挱瀵艰喘',
+    subtitle: '适合品牌直播带货',
     mode: 'human',
     model: 'SeeDance 2.0 Digital Human',
     ratio: '3:4',
@@ -367,15 +363,15 @@ const starterFeed: FeedItem[] = [
   {
     id: 'feed-6',
     title: 'Brand visual inspiration board',
-    subtitle: '閫傚悎娴峰绀惧獟棣栧睆',
+    subtitle: '适合海外社媒首屏',
     mode: 'image',
     model: 'Qwen Image',
     ratio: '3:4',
     board: 'inspiration',
-    category: '鍝佺墝娴锋姤',
+    category: '品牌海报',
     prompt: 'Minimal global brand campaign board with editorial composition and layered product storytelling.',
     coverUrl: 'https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80',
-    tags: ['鍝佺墝', '鐏垫劅', '鎺掔増'],
+    tags: ['品牌', '灵感', '排版'],
     creatorId: featuredCreators.marco.id,
     creatorName: featuredCreators.marco.name,
     creatorAvatar: featuredCreators.marco.avatar,
@@ -384,31 +380,22 @@ const starterFeed: FeedItem[] = [
   },
   {
     id: 'feed-7',
-    title: '棣欐皼鐭墖闀滃ご鑴氭湰',
-    subtitle: '闀滃ご璇█鍙洿鎺ョ户缁啓',
+    title: '香氛短片镜头脚本',
+    subtitle: '镜头语言可直接继续写',
     mode: 'video',
     model: 'Wan Video',
     ratio: '3:4',
     board: 'video',
-    category: '鏁呬簨鐭墖',
+    category: '故事短片',
     prompt: 'Perfume bottle reveal on black glass, slow push-in, moody lighting, luxury pacing.',
     coverUrl: 'https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80',
-    tags: ['闀滃ご', '鑴氭湰', '棣欐皼'],
+    tags: ['镜头', '脚本', '香氛'],
     creatorId: featuredCreators.yuna.id,
     creatorName: featuredCreators.yuna.name,
     creatorAvatar: featuredCreators.yuna.avatar,
     likesCount: 91,
     usesCount: 27,
   },
-]
-
-const toolOptions: Array<{ id: ToolId; title: string; note: string }> = [
-  { id: 'remove-watermark', title: 'AI Remove Watermark', note: 'Remove text, corner marks, and clutter from the background' },
-  { id: 'cutout', title: 'Smart Cutout', note: 'Fast subject and product cutout with transparent background' },
-  { id: 'upscale', title: 'HD Upscale', note: 'Enhance ecommerce images, posters, and fine details' },
-  { id: 'replace-bg', title: 'Replace Background', note: 'Swap scenes, materials, lighting, and color mood' },
-  { id: 'face-swap', title: '鎹㈣劯', note: '閫傚悎瑙掕壊鏇挎崲涓庡箍鍛婄増鏈寲' },
-  { id: 'restyle', title: 'Restyle / Outfit', note: 'Change outfits, repaint visuals, and shift style direction' },
 ]
 
 const defaultTeams: TeamItem[] = [
@@ -443,17 +430,17 @@ const defaultTeams: TeamItem[] = [
 function App() {
   const [page, setPage] = useState<Page>('home')
   const [theme, setTheme] = useState<ThemeMode>(() => (localStorage.getItem('creator-theme') as ThemeMode) || 'light')
-  const [locale, setLocale] = useState<Locale>(() => (localStorage.getItem('creator-locale') as Locale) || 'zh')
+  const [locale, setLocale] = useState<Locale>(() => (localStorage.getItem('creator-locale') === 'en' ? 'en' : 'zh'))
   const [homeBoard, setHomeBoard] = useState<HomeBoard>('image')
-  const [homeCategory, setHomeCategory] = useState('鍏ㄩ儴')
+  const [homeCategory, setHomeCategory] = useState('All')
   const [imageModel, setImageModel] = useState('Seedream')
   const [videoModel, setVideoModel] = useState('SeeDance 2.0 Pro')
   const [humanModel, setHumanModel] = useState('SeeDance 2.0 Digital Human')
   const [createMode, setCreateMode] = useState<CreateMode>('image')
   const [ratio, setRatio] = useState('3:4')
-  const [quality, setQuality] = useState('楂樻竻')
+  const [quality, setQuality] = useState('HD')
   const [videoDuration, setVideoDuration] = useState('8 sec')
-  const [soundMode, setSoundMode] = useState('闈欓煶')
+  const [soundMode, setSoundMode] = useState('Mute')
   const [referenceMode, setReferenceMode] = useState<'omni' | 'frames'>('omni')
   const [humanResolution, setHumanResolution] = useState('1080p')
   const [prompt, setPrompt] = useState('')
@@ -549,6 +536,8 @@ function App() {
   const modelRailRef = useRef<HTMLDivElement | null>(null)
 
   const uiText = translations[locale] || translations.zh
+  const isZh = locale === 'zh'
+  const t = useCallback((zh: string, en: string) => (isZh ? zh : en), [isZh])
 
   const syncModelRail = useCallback(() => {
     const rail = modelRailRef.current
@@ -578,6 +567,7 @@ function App() {
   useEffect(() => {
     const option = localeOptions.find((item) => item.code === locale)
     document.documentElement.dir = option?.dir || 'ltr'
+    document.documentElement.lang = locale
     localStorage.setItem('creator-locale', locale)
   }, [locale])
 
@@ -685,13 +675,82 @@ function App() {
   const humanModels = ['SeeDance 2.0 Digital Human', 'Wan Video', 'Veo']
   const ratioOptions = ['1:1', '3:4', '4:5', '9:16', '16:9']
   const durationOptions = ['4 sec', '6 sec', '8 sec', '10 sec', '12 sec', '15 sec']
-  const imageQualityOptions = ['鏍囧噯', '楂樻竻', '瓒呮竻']
+  const imageQualityOptions = ['Standard', 'HD', 'Ultra HD']
   const videoQualityOptions = ['720p', '1080p']
   const humanResolutionOptions = ['720p', '1080p']
+  const soundModeOptions = ['Mute', 'Generate audio']
   const videoReferenceModes = [
-    { value: 'omni' as const, label: 'Omni reference' },
-    { value: 'frames' as const, label: 'First/last frames' },
+    { value: 'omni' as const, label: t('全能参考', 'Omni reference') },
+    { value: 'frames' as const, label: t('首尾帧', 'First/last frames') },
   ]
+
+  const homeBoardTabs = [
+    { id: 'image' as const, label: t('图片模型', 'Image Models') },
+    { id: 'video' as const, label: t('视频玩法', 'Video Ideas') },
+    { id: 'inspiration' as const, label: t('发现灵感', 'Inspiration') },
+  ]
+
+  const imageCategoryOptions = [
+    { id: 'All', label: t('全部', 'All') },
+    { id: 'Weekly Picks', label: t('每周精选', 'Weekly Picks') },
+    { id: 'Ecommerce Product', label: t('电商产品图', 'Ecommerce Product') },
+    { id: 'AI Model', label: t('AI模特', 'AI Model') },
+    { id: 'Design Graphic', label: t('设计图', 'Design Graphic') },
+    { id: 'Graphic Design', label: t('平面设计', 'Graphic Design') },
+    { id: 'Anime & Game', label: t('动漫游戏', 'Anime & Game') },
+    { id: 'Illustration Style', label: t('风格插画', 'Illustration Style') },
+  ]
+
+  const videoCategoryOptions = [
+    { id: 'All', label: t('全部', 'All') },
+    { id: 'Product Ad', label: t('产品广告', 'Product Ad') },
+    { id: 'First/Last Frame', label: t('首尾帧', 'First/Last Frame') },
+    { id: 'Digital Human', label: t('数字人', 'Digital Human') },
+    { id: 'Voice Clip', label: t('配音片段', 'Voice Clip') },
+    { id: 'Story Short', label: t('故事短片', 'Story Short') },
+    { id: 'Shot Script', label: t('镜头脚本', 'Shot Script') },
+  ]
+
+  const inspirationCategoryOptions = [
+    { id: 'All', label: t('全部', 'All') },
+    { id: 'Brand Poster', label: t('品牌海报', 'Brand Poster') },
+    { id: 'Social Content', label: t('社媒内容', 'Social Content') },
+    { id: 'Visual Packaging', label: t('视觉包装', 'Visual Packaging') },
+    { id: 'Ecommerce Homepage', label: t('电商首页', 'Ecommerce Homepage') },
+    { id: 'Overseas Campaign', label: t('海外营销', 'Overseas Campaign') },
+    { id: 'Character Inspiration', label: t('角色灵感', 'Character Inspiration') },
+  ]
+
+  const toolOptionsLocalized: Array<{ id: ToolId; title: string; note: string }> = [
+    { id: 'remove-watermark', title: t('AI 去水印', 'AI Remove Watermark'), note: t('去除画面中的水印、字幕和杂物', 'Remove watermarks, subtitles, and clutter from the image') },
+    { id: 'cutout', title: t('智能抠图', 'Smart Cutout'), note: t('快速抠出主体或产品，保留透明背景', 'Cut out products or subjects with transparent background') },
+    { id: 'upscale', title: t('高清放大', 'HD Upscale'), note: t('提升清晰度，适合电商图和海报', 'Enhance resolution for ecommerce creatives and posters') },
+    { id: 'replace-bg', title: t('换背景', 'Replace Background'), note: t('替换场景、材质、光线和氛围', 'Swap scenes, materials, lighting, and mood') },
+    { id: 'face-swap', title: t('换脸', 'Face Swap'), note: t('适合角色替换和广告版本化', 'Useful for character replacement and ad variations') },
+    { id: 'restyle', title: t('换装/重绘', 'Restyle / Outfit'), note: t('调整服装、风格和画面质感', 'Change outfits, style direction, and visual finish') },
+  ]
+
+  const formatOptionLabel = useCallback(
+    (value: string) => {
+      const labels: Record<string, string> = {
+        Standard: t('标准', 'Standard'),
+        HD: t('高清', 'HD'),
+        'Ultra HD': t('超清', 'Ultra HD'),
+        Mute: t('静音', 'Mute'),
+        'Generate audio': t('生成声音', 'Generate audio'),
+        'Omni reference': t('全能参考', 'Omni reference'),
+        'First/last frames': t('首尾帧', 'First/last frames'),
+        '4 sec': t('4 秒', '4 sec'),
+        '6 sec': t('6 秒', '6 sec'),
+        '8 sec': t('8 秒', '8 sec'),
+        '10 sec': t('10 秒', '10 sec'),
+        '12 sec': t('12 秒', '12 sec'),
+        '15 sec': t('15 秒', '15 sec'),
+      }
+      return labels[value] || value
+    },
+    [t],
+  )
 
   const visibleHeroSlides = useMemo(
     () => Array.from({ length: 3 }, (_, index) => heroSlides[(slideIndex + index) % heroSlides.length]),
@@ -701,12 +760,17 @@ function App() {
   const recentProjectItems = recentAssets.slice(0, 8)
 
   const filteredFeed = useMemo(() => {
-    const categories = homeBoard === 'image' ? imageCategories : homeBoard === 'video' ? videoCategories : inspirationCategories
-    const activeCategories = categories.includes(homeCategory) ? homeCategory : '鍏ㄩ儴'
+    const categories =
+      homeBoard === 'image'
+        ? imageCategoryOptions.map((item) => item.id)
+        : homeBoard === 'video'
+          ? videoCategoryOptions.map((item) => item.id)
+          : inspirationCategoryOptions.map((item) => item.id)
+    const activeCategories = categories.includes(homeCategory) ? homeCategory : 'All'
     const query = searchTerm.trim().toLowerCase()
     return publicFeed.filter((item) => {
       const matchBoard = item.board === homeBoard
-      const matchCategory = activeCategories === '鍏ㄩ儴' || item.category === activeCategories
+      const matchCategory = activeCategories === 'All' || item.category === activeCategories
       const matchSearch =
         !query ||
         item.title.toLowerCase().includes(query) ||
@@ -748,10 +812,19 @@ function App() {
           ? 'SeeDance 2.0'
           : videoModel
         : humanModel
-  const categoryTabs = homeBoard === 'image' ? imageCategories : homeBoard === 'video' ? videoCategories : inspirationCategories
+  const categoryTabs =
+    homeBoard === 'image' ? imageCategoryOptions : homeBoard === 'video' ? videoCategoryOptions : inspirationCategoryOptions
   const selectedTeam = teams.find((team) => team.id === activeTeamId) || teams[0]
   const unreadCount = notifications.filter((item) => !item.is_read).length
   const selectedPlan = paypalPlans.find((plan) => plan.code === selectedPlanCode) || paypalPlans[1]
+  const billingPeriodLabel =
+    billingPeriod === 'single'
+      ? t('单月购买', 'Single month')
+      : billingPeriod === 'monthly'
+        ? t('按月', 'Monthly')
+        : billingPeriod === 'quarterly'
+          ? t('季度', 'Quarterly')
+          : t('包年', 'Yearly')
 
   const pickPlaceholder = (mode: CreateMode) => {
     if (mode === 'video') {
@@ -774,7 +847,7 @@ function App() {
     setStartFrame(null)
     setEndFrame(null)
     setReferenceMode('omni')
-    setQuality(mode === 'video' ? '1080p' : '楂樻竻')
+    setQuality(mode === 'video' ? '1080p' : 'HD')
     setHumanResolution('1080p')
     setTemplateItem(null)
     setTemplatePrompt('')
@@ -934,7 +1007,7 @@ function App() {
       try {
         await removeReferenceAsset(item.storagePath)
       } catch {
-        addStatus('鍙傝€冨浘宸蹭粠褰撳墠椤甸潰绉婚櫎')
+        addStatus('参考图已从当前页面移除')
       }
     }
     URL.revokeObjectURL(item.previewUrl)
@@ -1027,7 +1100,7 @@ function App() {
         imageCount: 1,
         videoQuality: quality,
         videoMode: soundMode,
-        generateAudio: soundMode === '鐢熸垚澹伴煶',
+        generateAudio: soundMode === 'Generate audio',
         humanResolution,
       },
     }
@@ -1093,11 +1166,11 @@ function App() {
             )
           }
         } catch {
-          addStatus('鏈湴宸茬敓鎴愶紝鏁版嵁搴撹褰曠◢鍚庡彲缁х画琛ュ啓')
+          addStatus('本地已生成，数据库记录稍后可继续补写')
         }
       }
     } catch (error) {
-      const message = error instanceof Error ? error.message : '鐢熸垚澶辫触'
+      const message = error instanceof Error ? error.message : '生成失败'
       setConversation((current) => [
         ...current,
         {
@@ -1157,7 +1230,7 @@ function App() {
     setPublicFeed((current) => [feedItem, ...current])
     setRecentAssets((current) => current.map((item) => (item.id === asset.id ? { ...item, shared: true } : item)))
     setPublishOpen(false)
-    addStatus('浣滃搧宸插垎浜埌棣栭〉')
+    addStatus('作品已分享到首页')
   }
 
   const handleToolRun = async () => {
@@ -1211,13 +1284,13 @@ function App() {
         if (error) throw error
         if (data.session) {
           setLoginOpen(false)
-          addStatus('娉ㄥ唽鎴愬姛锛屽凡鑷姩鐧诲綍')
+          addStatus('注册成功，已自动登录')
         } else {
-          setAuthError('褰撳墠鍚庡彴浠嶅紑鍚簡閭楠岃瘉锛岃鍏堝湪 Supabase 鍏抽棴 Confirm email')
+          setAuthError('当前后台仍开启了邮箱验证，请先在 Supabase 关闭 Confirm email')
         }
       }
     } catch (error) {
-      setAuthError(error instanceof Error ? error.message : '鐧诲綍澶辫触')
+      setAuthError(error instanceof Error ? error.message : '登录失败')
     } finally {
       setAuthLoading(false)
     }
@@ -1353,10 +1426,11 @@ function App() {
       setActiveTeamId(nextTeams[0].id)
     }
 
-    addStatus(`宸茶В鏁ｅ洟闃燂細${target.name}`)
+    addStatus(`已解散团队：${target.name}`)
   }
 
-  const boardTitle = homeBoard === 'image' ? '鍥剧墖妯″瀷' : homeBoard === 'video' ? '瑙嗛鐜╂硶' : '鍙戠幇鐏垫劅'
+  const boardTitle =
+    homeBoard === 'image' ? t('图片模型', 'Image Models') : homeBoard === 'video' ? t('视频玩法', 'Video Ideas') : t('发现灵感', 'Inspiration')
 
   const findReferenceByKind = (kind: ReferenceItem['kind']) => references.find((item) => item.kind === kind) || null
 
@@ -1428,9 +1502,9 @@ function App() {
       return (
         <div className={`reference-upload-grid ${compact ? 'compact' : ''}`}>
           <div className="reference-square-grid">
-            {renderInlineReferenceSlot('image', '鍥剧墖', 'image/*')}
-            {renderInlineReferenceSlot('video', '瑙嗛', 'video/*')}
-            {renderInlineReferenceSlot('audio', '闊抽', 'audio/*')}
+            {renderInlineReferenceSlot('image', t('图片', 'Image'), 'image/*')}
+            {renderInlineReferenceSlot('video', t('视频', 'Video'), 'video/*')}
+            {renderInlineReferenceSlot('audio', t('音频', 'Audio'), 'audio/*')}
           </div>
         </div>
       )
@@ -1446,11 +1520,11 @@ function App() {
           />
         ) : null}
         <div className="reference-square-grid">
-          {renderInlineReferenceSlot('image', '鍥剧墖', 'image/*')}
+          {renderInlineReferenceSlot('image', t('图片', 'Image'), 'image/*')}
           <button className="reference-slot compact-slot asset-square-button" onClick={() => setAssetPickerOpen(true)}>
             <div className="reference-slot-empty">
               <FolderOpen size={16} />
-              <span>璧勪骇</span>
+              <span>{t('资产', 'Assets')}</span>
             </div>
           </button>
         </div>
@@ -1461,9 +1535,9 @@ function App() {
   const renderModeComposerTabs = () => (
     <div className="composer-mode-tabs">
       {[
-        { id: 'image' as const, label: '鍥剧墖鐢熸垚', icon: <ImageIcon size={16} /> },
-        { id: 'video' as const, label: '瑙嗛鐢熸垚', icon: <Video size={16} /> },
-        { id: 'human' as const, label: 'Digital Human', icon: <Bot size={16} /> },
+        { id: 'image' as const, label: t('图片生成', 'Image Generation'), icon: <ImageIcon size={16} /> },
+        { id: 'video' as const, label: t('视频生成', 'Video Generation'), icon: <Video size={16} /> },
+        { id: 'human' as const, label: t('数字人', 'Digital Human'), icon: <Bot size={16} /> },
       ].map((mode) => (
         <button key={mode.id} className={createMode === mode.id ? 'selected' : ''} onClick={() => openFreshCreate(mode.id)}>
           {mode.icon}
@@ -1474,8 +1548,9 @@ function App() {
   )
 
   const renderSettingsPicker = () => {
-    const settingsLabel = createMode === 'video' ? `${ratio} ${quality}` : `${ratio} ${createMode === 'human' ? humanResolution : quality}`
-    const qualityLabel = createMode === 'video' ? 'Select resolution' : createMode === 'human' ? 'Select resolution' : 'Select clarity'
+    const qualityDisplay = createMode === 'human' ? humanResolution : formatOptionLabel(quality)
+    const settingsLabel = createMode === 'video' ? `${ratio} ${quality}` : `${ratio} ${qualityDisplay}`
+    const qualityLabel = createMode === 'video' ? t('选择分辨率', 'Select resolution') : createMode === 'human' ? t('选择分辨率', 'Select resolution') : t('选择清晰度', 'Select clarity')
     const qualityValues = createMode === 'image' ? imageQualityOptions : createMode === 'video' ? videoQualityOptions : humanResolutionOptions
     const currentQuality = createMode === 'human' ? humanResolution : quality
 
@@ -1488,7 +1563,7 @@ function App() {
         {openPicker === 'settings' ? (
           <div className="picker-menu settings-menu">
             <div className="settings-group">
-              <span>閫夋嫨姣斾緥</span>
+              <span>{t('选择比例', 'Select ratio')}</span>
               <div className="settings-options">
                 {ratioOptions.map((option) => (
                   <button key={option} className={ratio === option ? 'selected' : ''} onClick={() => setRatio(option)}>
@@ -1509,7 +1584,7 @@ function App() {
                       else setQuality(option)
                     }}
                   >
-                    {option}
+                    {createMode === 'image' ? formatOptionLabel(option) : option}
                   </button>
                 ))}
               </div>
@@ -1524,7 +1599,7 @@ function App() {
     <div className="create-control-stack">
       <div className="picker-row create-picker-row">
         <Picker
-          label="妯″瀷"
+          label={t('模型', 'Model')}
           value={activeModel}
           open={openPicker === 'model'}
           onToggle={() => setOpenPicker((current) => (current === 'model' ? null : 'model'))}
@@ -1538,13 +1613,13 @@ function App() {
         />
         {createMode === 'video' ? (
           <Picker
-            label="Reference"
-            value={referenceMode === 'frames' ? 'First/last frames' : 'Omni reference'}
+            label={t('参考方式', 'Reference')}
+            value={referenceMode === 'frames' ? t('首尾帧', 'First/last frames') : t('全能参考', 'Omni reference')}
             open={openPicker === 'reference-mode'}
             onToggle={() => setOpenPicker((current) => (current === 'reference-mode' ? null : 'reference-mode'))}
             options={videoReferenceModes.map((mode) => mode.label)}
             onSelect={(value) => {
-              setReferenceMode(value === 'First/last frames' ? 'frames' : 'omni')
+              setReferenceMode(value === t('首尾帧', 'First/last frames') ? 'frames' : 'omni')
               setOpenPicker(null)
             }}
           />
@@ -1552,11 +1627,12 @@ function App() {
         {renderSettingsPicker()}
         {createMode !== 'image' ? (
           <Picker
-            label="鏃堕暱"
+            label={t('时长', 'Duration')}
             value={videoDuration}
             open={openPicker === 'duration'}
             onToggle={() => setOpenPicker((current) => (current === 'duration' ? null : 'duration'))}
             options={durationOptions}
+            formatOption={formatOptionLabel}
             onSelect={(value) => {
               setVideoDuration(value)
               setOpenPicker(null)
@@ -1565,11 +1641,12 @@ function App() {
         ) : null}
         {createMode === 'video' ? (
           <Picker
-            label="澹伴煶"
+            label={t('声音', 'Audio')}
             value={soundMode}
             open={openPicker === 'sound'}
             onToggle={() => setOpenPicker((current) => (current === 'sound' ? null : 'sound'))}
-            options={['闈欓煶', '鐢熸垚澹伴煶']}
+            options={soundModeOptions}
+            formatOption={formatOptionLabel}
             onSelect={(value) => {
               setSoundMode(value)
               setOpenPicker(null)
@@ -1577,7 +1654,7 @@ function App() {
           />
         ) : null}
         <button className={`generate-button inline-generate ${prompt.trim() ? 'active' : ''}`} onClick={() => void submitGeneration()}>
-          {isGenerating ? 'Generating...' : sessionOpen ? 'Send' : 'Start'}
+          {isGenerating ? t('生成中...', 'Generating...') : sessionOpen ? t('发送', 'Send') : t('开始生成', 'Start')}
         </button>
       </div>
     </div>
@@ -1592,56 +1669,58 @@ function App() {
           </span>
           <span>
             <strong>{uiText.brand}</strong>
-            <small>Creative operating system</small>
+            <small>{t('创意工作系统', 'Creative operating system')}</small>
           </span>
         </button>
 
         <nav className="side-nav">
           <button className={page === 'home' ? 'active' : ''} onClick={() => setPage('home')}>
             <LayoutDashboard size={18} />
-            棣栭〉
+            {t('首页', 'Home')}
           </button>
 
           <div className="nav-group">
             <button className={page === 'create' ? 'active' : ''} onClick={() => setPage('create')}>
               <Sparkles size={18} />
-              鍒涗綔
+              {t('创作', 'Create')}
             </button>
             <div className="side-subnav">
               <button className={page === 'create' && createMode === 'image' ? 'active' : ''} onClick={() => openFreshCreate('image')}>
-                鍥剧墖鐢熸垚
+                {t('图片生成', 'Image Generation')}
               </button>
               <button className={page === 'create' && createMode === 'video' ? 'active' : ''} onClick={() => openFreshCreate('video')}>
-                瑙嗛鐢熸垚
+                {t('视频生成', 'Video Generation')}
               </button>
               <button className={page === 'create' && createMode === 'human' ? 'active' : ''} onClick={() => openFreshCreate('human')}>
-                鏁板瓧浜?              </button>
+                {t('数字人', 'Digital Human')}
+              </button>
             </div>
           </div>
 
           <button className={page === 'tools' ? 'active' : ''} onClick={() => setPage('tools')}>
             <Wand2 size={18} />
-            AI 搴旂敤宸ュ叿绠?          </button>
+            {t('AI 图像应用工具箱', 'AI Image Toolbox')}
+          </button>
           <button className={page === 'assets' ? 'active' : ''} onClick={() => setPage('assets')}>
             <FolderOpen size={18} />
-            璧勪骇
+            {t('资产', 'Assets')}
           </button>
           <button className={page === 'profile' ? 'active' : ''} onClick={() => setPage('profile')}>
             <UserCircle2 size={18} />
-            涓汉涓績
+            {t('个人中心', 'Profile')}
           </button>
           <button className={page === 'team' ? 'active' : ''} onClick={() => setPage('team')}>
             <Users size={18} />
-            鍥㈤槦绌洪棿
+            {t('团队空间', 'Team Space')}
           </button>
         </nav>
 
         <div className="sidebar-footer">
           <div>
             <strong>{currentUser?.credits ?? 0}</strong>
-            <span>鍙敤绉垎</span>
+            <span>{t('可用积分', 'Available credits')}</span>
           </div>
-          <button onClick={() => setMembershipOpen(true)}>Upgrade membership</button>
+          <button onClick={() => setMembershipOpen(true)}>{t('升级会员', 'Upgrade membership')}</button>
         </div>
       </aside>
 
@@ -1652,7 +1731,7 @@ function App() {
             <input
               value={searchTerm}
               onChange={(event) => setSearchTerm(event.target.value)}
-              placeholder="Search models, templates, and inspiration"
+              placeholder={t('搜索模型、模板和灵感', 'Search models, templates, and inspiration')}
             />
           </label>
 
@@ -1680,21 +1759,21 @@ function App() {
               {notificationsOpen ? (
                 <div className="menu-panel notifications-panel">
                   <div className="menu-header">
-                    <strong>绯荤粺娑堟伅</strong>
+                    <strong>{t('系统消息', 'System Messages')}</strong>
                   </div>
                   {notifications.length ? (
                     notifications.map((item) => {
                       const detail = item.system_notifications?.[0]
                       return (
                         <article key={item.id} className="notice-row">
-                          <strong>{detail?.title || '绯荤粺閫氱煡'}</strong>
-                          <p>{detail?.message || 'You have a new system message.'}</p>
+                          <strong>{detail?.title || t('系统通知', 'System Notice')}</strong>
+                          <p>{detail?.message || t('你有一条新的系统消息。', 'You have a new system message.')}</p>
                           <span>{formatTime(item.created_at)}</span>
                         </article>
                       )
                     })
                   ) : (
-                    <div className="empty-note">No new messages yet.</div>
+                    <div className="empty-note">{t('暂时还没有新消息。', 'No new messages yet.')}</div>
                   )}
                 </div>
               ) : null}
@@ -1703,7 +1782,7 @@ function App() {
             <div className="menu-wrap account-wrap" ref={accountRef} onMouseEnter={() => setAccountOpen(true)} onMouseLeave={() => setAccountOpen(false)}>
               <button type="button" className="account-trigger" onClick={() => setAccountOpen((current) => !current)}>
                 <img src={currentUser?.avatar || demoUser.avatar} alt="avatar" />
-                <span>{currentUser?.name || 'Not signed in'}</span>
+                <span>{currentUser?.name || t('未登录', 'Not signed in')}</span>
                 <ChevronDown size={15} />
               </button>
               {accountOpen ? (
@@ -1711,8 +1790,8 @@ function App() {
                   <div className="account-summary">
                     <img src={currentUser?.avatar || demoUser.avatar} alt="avatar" />
                     <div>
-                      <strong>{currentUser?.membership === 'Pro' ? 'Member account' : 'Standard account'}</strong>
-                      <span>{currentUser?.credits ?? 0} 绉垎浣欓</span>
+                      <strong>{currentUser?.membership === 'Pro' ? t('会员账号', 'Member account') : t('标准账号', 'Standard account')}</strong>
+                      <span>{currentUser?.credits ?? 0} {t('积分余额', 'credits')}</span>
                     </div>
                   </div>
                   <button
@@ -1722,7 +1801,8 @@ function App() {
                     }}
                   >
                     <CreditCard size={15} />
-                    鍏呭€?/ 寮€閫氫細鍛?                  </button>
+                    {t('充值 / 开通会员', 'Top up / Membership')}
+                  </button>
                   <button
                     onClick={() => {
                       setSettingsOpen(true)
@@ -1730,7 +1810,7 @@ function App() {
                     }}
                   >
                     <Settings size={15} />
-                    璐﹀彿璁剧疆
+                    {t('账号设置', 'Account Settings')}
                   </button>
                   <button
                     onClick={() => {
@@ -1739,12 +1819,13 @@ function App() {
                     }}
                   >
                     <UserCircle2 size={15} />
-                    涓汉涓績
+                    {t('个人中心', 'Profile')}
                   </button>
                   {currentUser ? (
                     <button onClick={() => void handleLogout()}>
                       <LogOut size={15} />
-                      閫€鍑虹櫥褰?                    </button>
+                      {t('退出登录', 'Log out')}
+                    </button>
                   ) : (
                     <button
                       onClick={() => {
@@ -1753,7 +1834,7 @@ function App() {
                       }}
                     >
                       <UserCircle2 size={15} />
-                      鐧诲綍 / 娉ㄥ唽
+                      {t('登录 / 注册', 'Log in / Sign up')}
                     </button>
                   )}
                 </div>
@@ -1772,7 +1853,7 @@ function App() {
                   <article key={`${slide.id}-${slideIndex}`} className="hero-slide">
                     <img src={slide.image} alt={slide.title} />
                     <div className="hero-copy">
-                      <span>Global creative marketing</span>
+                      <span>{t('全球创意营销', 'Global creative marketing')}</span>
                       <h1>{slide.title}</h1>
                       <p>{slide.note}</p>
                     </div>
@@ -1783,7 +1864,7 @@ function App() {
 
             <section className="quick-model-section">
               <div className="section-row">
-                <h2>涓€閿€夋嫨妯″瀷</h2>
+                <h2>{t('一键选择模型', 'Pick a Model')}</h2>
               </div>
               <div className="quick-model-carousel">
                 {canScrollModelLeft ? (
@@ -1815,7 +1896,7 @@ function App() {
                         <strong>{badge.id}</strong>
                         <small>{badge.vendor}</small>
                       </span>
-                      <span className="model-chip-use">浣跨敤</span>
+                      <span className="model-chip-use">{t('使用', 'Use')}</span>
                     </button>
                   ))}
                 </div>
@@ -1832,17 +1913,13 @@ function App() {
             </section>
 
             <section className="home-board-tabs">
-              {[
-                { id: 'image', label: '鍥剧墖妯″瀷' },
-                { id: 'video', label: '瑙嗛鐜╂硶' },
-                { id: 'inspiration', label: '鍙戠幇鐏垫劅' },
-              ].map((tab) => (
+              {homeBoardTabs.map((tab) => (
                 <button
                   key={tab.id}
                   className={homeBoard === tab.id ? 'selected' : ''}
                   onClick={() => {
                     setHomeBoard(tab.id as HomeBoard)
-                    setHomeCategory('鍏ㄩ儴')
+                    setHomeCategory('All')
                   }}
                 >
                   {tab.label}
@@ -1852,8 +1929,8 @@ function App() {
 
             <section className="category-switcher">
               {categoryTabs.map((tab) => (
-                <button key={tab} className={homeCategory === tab ? 'selected' : ''} onClick={() => setHomeCategory(tab)}>
-                  {tab}
+                <button key={tab.id} className={homeCategory === tab.id ? 'selected' : ''} onClick={() => setHomeCategory(tab.id)}>
+                  {tab.label}
                 </button>
               ))}
             </section>
@@ -1872,7 +1949,7 @@ function App() {
                       className="feed-overlay-action"
                       onClick={() => handleUseTemplate(item)}
                     >
-                      浣跨敤妯℃澘
+                      {t('使用模板', 'Use Template')}
                     </button>
                   </div>
                   <div className="feed-meta">
@@ -1892,8 +1969,8 @@ function App() {
                   <div className="create-landing">
                     <div className="create-header stacked-header">
                       <div>
-                        <span className="eyebrow">Creative workspace</span>
-                        <h1>{createMode === 'image' ? 'Image generation' : createMode === 'video' ? 'Video generation' : 'Digital human'}</h1>
+                        <span className="eyebrow">{t('创意工作台', 'Creative workspace')}</span>
+                        <h1>{createMode === 'image' ? t('图片生成', 'Image generation') : createMode === 'video' ? t('视频生成', 'Video generation') : t('数字人', 'Digital human')}</h1>
                       </div>
                     </div>
 
@@ -1904,10 +1981,10 @@ function App() {
                         onChange={(event) => setPrompt(event.target.value)}
                         placeholder={
                           createMode === 'image'
-                            ? 'Describe the image, style, shot, material, or ad feeling you want to create.'
+                            ? t('描述你想生成的图片内容、风格、镜头、材质或广告感觉。', 'Describe the image, style, shot, material, or ad feeling you want to create.')
                             : createMode === 'video'
-                              ? 'Describe the video scene, subject, camera movement, rhythm, and reference style.'
-                              : 'Enter what the digital human should say.'
+                              ? t('描述视频场景、主体、镜头运动、节奏和参考风格。', 'Describe the video scene, subject, camera movement, rhythm, and reference style.')
+                              : t('输入数字人要说的话。', 'Enter what the digital human should say.')
                         }
                       />
                       {renderReferenceUploader()}
@@ -1918,8 +1995,8 @@ function App() {
                   <div className="workspace-session">
                     <div className="session-header stacked-header">
                       <div>
-                        <span className="eyebrow">Conversation</span>
-                        <h1>{createMode === 'image' ? 'Image creation' : createMode === 'video' ? 'Video creation' : 'Digital human creation'}</h1>
+                        <span className="eyebrow">{t('对话创作', 'Conversation')}</span>
+                        <h1>{createMode === 'image' ? t('图片创作', 'Image creation') : createMode === 'video' ? t('视频创作', 'Video creation') : t('数字人创作', 'Digital human creation')}</h1>
                       </div>
                     </div>
 
@@ -1927,7 +2004,7 @@ function App() {
                       {conversation.map((item) => (
                         <article key={item.id} className={`message ${item.role}`}>
                           <div className="message-head">
-                            <strong>{item.role === 'user' ? 'You' : 'Creator AI'}</strong>
+                            <strong>{item.role === 'user' ? t('你', 'You') : 'Creator AI'}</strong>
                             <span>{formatTime(item.createdAt)}</span>
                           </div>
                           <p>{item.text}</p>
@@ -1935,16 +2012,16 @@ function App() {
                             <div className="message-media">
                               <img src={item.assetUrl} alt="generated result" />
                               <div className="message-actions">
-                                <button onClick={() => void submitGeneration({ prompt: item.text, mode: item.mode || createMode })}>閲嶆柊鐢熸垚</button>
+                                <button onClick={() => void submitGeneration({ prompt: item.text, mode: item.mode || createMode })}>{t('重新生成', 'Regenerate')}</button>
                                 <button
                                   onClick={() => {
                                     setPrompt(item.text)
                                     window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' })
                                   }}
                                 >
-                                  閲嶆柊缂栬緫
+                                  {t('重新编辑', 'Edit Again')}
                                 </button>
-                                <button onClick={() => openPublishModal(item.id)}>鍒嗕韩</button>
+                                <button onClick={() => openPublishModal(item.id)}>{t('分享', 'Share')}</button>
                               </div>
                             </div>
                           ) : null}
@@ -1957,7 +2034,7 @@ function App() {
                       <textarea
                         value={prompt}
                         onChange={(event) => setPrompt(event.target.value)}
-                        placeholder="Keep telling me what to change, or add a new request."
+                        placeholder={t('继续告诉我哪里要改，或者直接补充新的需求。', 'Keep telling me what to change, or add a new request.')}
                       />
                       {renderReferenceUploader(true)}
                       {renderCreatePickers()}
@@ -1969,10 +2046,10 @@ function App() {
               <aside className="create-sidebar">
                 <div className="create-sidebar-panel">
                   <div className="section-row">
-                    <h2>Recent generations</h2>
+                    <h2>{t('最近生成', 'Recent generations')}</h2>
                     <div className="row-actions">
                       <button className="secondary-button" onClick={() => openFreshCreate(createMode)}>
-                        鏂板缓
+                        {t('新建', 'New')}
                       </button>
                     </div>
                   </div>
@@ -1991,14 +2068,14 @@ function App() {
                           <button
                             className="recent-project-delete"
                             onClick={() => void deleteAsset(asset.id)}
-                            title="删除这条记录"
+                            title={t('删除这条记录', 'Delete this record')}
                           >
                             <Trash2 size={14} />
                           </button>
                         </div>
                       ))
                     ) : (
-                      <div className="empty-note">Your recent images, videos, and digital humans will appear here.</div>
+                      <div className="empty-note">{t('你最近生成的图片、视频和数字人会显示在这里。', 'Your recent images, videos, and digital humans will appear here.')}</div>
                     )}
                   </div>
                 </div>
@@ -2011,7 +2088,7 @@ function App() {
           <section className="page-content tool-page">
             <div className="tool-layout">
               <aside className="tool-nav">
-                {toolOptions.map((tool) => (
+                {toolOptionsLocalized.map((tool) => (
                   <button key={tool.id} className={selectedTool === tool.id ? 'selected' : ''} onClick={() => setSelectedTool(tool.id)}>
                     <strong>{tool.title}</strong>
                     <span>{tool.note}</span>
@@ -2028,23 +2105,24 @@ function App() {
                           <img src={toolAsset.previewUrl} alt={toolAsset.name} />
                           <div className="tool-stage-copy">
                             <strong>{toolAsset.name}</strong>
-                            <span>Click to replace this source, or import another asset</span>
+                            <span>{t('点击替换这张素材，或从资产中重新导入。', 'Click to replace this source, or import another asset')}</span>
                           </div>
                         </div>
                       ) : (
                         <div className="tool-stage-empty">
                           <Upload size={20} />
-                          <strong>涓婁紶鍥剧墖</strong>
-                          <span>鏀寔鏈湴涓婁紶锛屼篃鍙互浠庤祫浜т腑閫夋嫨绱犳潗</span>
+                          <strong>{t('上传图片', 'Upload image')}</strong>
+                          <span>{t('支持本地上传，也可以从资产中选择素材', 'Upload locally or import an asset')}</span>
                         </div>
                       )}
                     </button>
 
                     <div className="tool-source-actions">
                       <button className="secondary-button" onClick={() => setAssetPickerOpen(true)}>
-                        浠庤祫浜у鍏?                      </button>
+                        {t('从资产导入', 'Import from assets')}
+                      </button>
                       <label className="secondary-button">
-                        鏈湴涓婁紶
+                        {t('本地上传', 'Upload local')}
                         <input
                           type="file"
                           hidden
@@ -2065,7 +2143,7 @@ function App() {
                             setToolOutputUrl('')
                           }}
                         >
-                          娓呯┖绱犳潗
+                          {t('清空素材', 'Clear source')}
                         </button>
                       ) : null}
                     </div>
@@ -2073,13 +2151,13 @@ function App() {
 
                   <div className="tool-controls tool-control-card">
                     <div className="tool-input-header">
-                      <strong>鎿嶄綔璇存槑</strong>
-                      <span>Describe how you want AI to process this image</span>
+                      <strong>{t('操作说明', 'Instructions')}</strong>
+                      <span>{t('描述你希望 AI 如何处理这张图片', 'Describe how you want AI to process this image')}</span>
                     </div>
                     <textarea
                       value={toolPrompt}
                       onChange={(event) => setToolPrompt(event.target.value)}
-                      placeholder="For example: remove the watermark in the top right, keep the product edge clean, or switch the background to pure white and increase clarity."
+                      placeholder={t('例如：去掉右上角水印，保留产品边缘，或把背景换成纯白并提升清晰度。', 'For example: remove the watermark in the top right, keep the product edge clean, or switch the background to pure white and increase clarity.')}
                     />
                     <div className="tool-actions">
                       {toolOutputUrl ? (
@@ -2087,11 +2165,11 @@ function App() {
                           className="secondary-button"
                           onClick={() => downloadUrlToLocal(toolOutputUrl, `tool-result-${Date.now()}.png`)}
                         >
-                          下载到本地
+                          {t('下载到本地', 'Download')}
                         </button>
                       ) : null}
                       <button className="generate-button active" onClick={() => void handleToolRun()}>
-                        {toolBusy ? '处理中...' : '开始处理'}
+                        {toolBusy ? t('处理中...', 'Processing...') : t('开始处理', 'Start')}
                       </button>
                     </div>
                   </div>
@@ -2099,15 +2177,15 @@ function App() {
 
                 <div className="tool-result-shell">
                   <div className="section-row">
-                    <h2>处理结果</h2>
+                    <h2>{t('处理结果', 'Result')}</h2>
                     {toolOutputUrl ? (
                       <button className="secondary-button" onClick={() => downloadUrlToLocal(toolOutputUrl, `tool-result-${Date.now()}.png`)}>
-                        下载到本地
+                        {t('下载到本地', 'Download')}
                       </button>
                     ) : null}
                   </div>
                   <div className="tool-result">
-                    {toolOutputUrl ? <img src={toolOutputUrl} alt="tool output" /> : <span>处理完成后的图片会显示在这里</span>}
+                    {toolOutputUrl ? <img src={toolOutputUrl} alt="tool output" /> : <span>{t('处理完成后的图片会显示在这里', 'The processed image will appear here')}</span>}
                   </div>
                 </div>
               </div>
@@ -2118,14 +2196,14 @@ function App() {
         {page === 'assets' ? (
           <section className="page-content">
             <div className="section-row">
-              <h1>璧勪骇</h1>
+              <h1>{t('资产', 'Assets')}</h1>
             </div>
 
             <div className="asset-type-switcher">
               {[
-                { id: 'image' as const, label: '鍥剧墖' },
-                { id: 'video' as const, label: '瑙嗛' },
-                { id: 'human' as const, label: 'Digital Human' },
+                { id: 'image' as const, label: t('图片', 'Image') },
+                { id: 'video' as const, label: t('视频', 'Video') },
+                { id: 'human' as const, label: t('数字人', 'Digital Human') },
               ].map((tab) => (
                 <button key={tab.id} className={assetFilter === tab.id ? 'selected' : ''} onClick={() => setAssetFilter(tab.id)}>
                   {tab.label}
@@ -2140,18 +2218,18 @@ function App() {
                     <img src={asset.url} alt={asset.title} />
                     <div className="asset-card-overlay">
                       <div className="asset-overlay-top">
-                        <span className="asset-type-badge">{asset.mode === 'image' ? 'Image' : asset.mode === 'video' ? 'Video' : 'Digital Human'}</span>
+                        <span className="asset-type-badge">{asset.mode === 'image' ? t('图片', 'Image') : asset.mode === 'video' ? t('视频', 'Video') : t('数字人', 'Digital Human')}</span>
                         <div className="asset-overlay-actions">
-                          <button className={asset.favorite ? 'active' : ''} onClick={() => toggleFavoriteAsset(asset.id)} title="鏀惰棌">
+                          <button className={asset.favorite ? 'active' : ''} onClick={() => toggleFavoriteAsset(asset.id)} title={t('收藏', 'Favorite')}>
                             <Heart size={14} />
                           </button>
-                          <button onClick={() => downloadAssetToLocal(asset)} title="Download to local">
+                          <button onClick={() => downloadAssetToLocal(asset)} title={t('下载到本地', 'Download to local')}>
                             <Download size={14} />
                           </button>
-                          <button onClick={() => openPublishModal(asset.id)} title="Share to homepage">
+                          <button onClick={() => openPublishModal(asset.id)} title={t('分享到首页', 'Share to homepage')}>
                             <Share2 size={14} />
                           </button>
-                          <button onClick={() => void deleteAsset(asset.id)} title="鍒犻櫎">
+                          <button onClick={() => void deleteAsset(asset.id)} title={t('删除', 'Delete')}>
                             <Trash2 size={14} />
                           </button>
                         </div>
@@ -2159,7 +2237,7 @@ function App() {
                       <div className="asset-overlay-bottom">
                         <button onClick={() => reopenAssetInCreate(asset)}>
                           <Wand2 size={14} />
-                          缁х画缂栬緫
+                          {t('继续编辑', 'Continue editing')}
                         </button>
                       </div>
                     </div>
@@ -2171,7 +2249,7 @@ function App() {
                 </article>
               ))}
             </div>
-            {!filteredAssets.length ? <div className="empty-note">There is no content in this category yet. Create something first.</div> : null}
+            {!filteredAssets.length ? <div className="empty-note">{t('这个分类下还没有内容，先去创作一些吧。', 'There is no content in this category yet. Create something first.')}</div> : null}
           </section>
         ) : null}
 
@@ -2195,26 +2273,31 @@ function App() {
             <div className="profile-stats">
               <div>
                 <strong>{activeProfileStats.followers}</strong>
-                <span>绮変笣</span>
+                <span>{t('粉丝', 'Followers')}</span>
               </div>
               <div>
                 <strong>{activeProfileStats.following}</strong>
-                <span>鍏虫敞</span>
+                <span>{t('关注', 'Following')}</span>
               </div>
               <div>
                 <strong>{activeProfileStats.uses}</strong>
-                <span>Works used</span>
+                <span>{t('作品被使用', 'Works used')}</span>
               </div>
               <div>
                 <strong>{activeProfileStats.likes}</strong>
-                <span>鑾疯禐娆℃暟</span>
+                <span>{t('获赞次数', 'Likes')}</span>
               </div>
             </div>
 
             <div className="category-switcher compact">
-              {['All', 'Image', 'Video', 'Digital Human'].map((item) => (
-                <button key={item} className={profileFilter === item ? 'selected' : ''} onClick={() => setProfileFilter(item as typeof profileFilter)}>
-                  {item}
+              {[
+                { id: 'All', label: t('全部', 'All') },
+                { id: 'Image', label: t('图片', 'Image') },
+                { id: 'Video', label: t('视频', 'Video') },
+                { id: 'Digital Human', label: t('数字人', 'Digital Human') },
+              ].map((item) => (
+                <button key={item.id} className={profileFilter === item.id ? 'selected' : ''} onClick={() => setProfileFilter(item.id as typeof profileFilter)}>
+                  {item.label}
                 </button>
               ))}
             </div>
@@ -2236,10 +2319,10 @@ function App() {
         {page === 'team' ? (
           <section className="page-content">
             <div className="section-row">
-              <h1>鍥㈤槦绌洪棿</h1>
+              <h1>{t('团队空间', 'Team Space')}</h1>
               <button className="generate-button active small" onClick={() => setCreateTeamOpen(true)}>
                 <Plus size={15} />
-                鍒涘缓鍥㈤槦
+                {t('创建团队', 'Create Team')}
               </button>
             </div>
 
@@ -2248,7 +2331,7 @@ function App() {
                 {teams.map((team) => (
                   <button key={team.id} className={activeTeamId === team.id ? 'selected' : ''} onClick={() => setActiveTeamId(team.id)}>
                     <strong>{team.name}</strong>
-                    <span>{team.members} members</span>
+                    <span>{team.members} {t('名成员', 'members')}</span>
                   </button>
                 ))}
               </aside>
@@ -2257,52 +2340,53 @@ function App() {
                 <div className="team-hero">
                   <div>
                     <h2>{selectedTeam.name}</h2>
-                    <p>Images, videos, and reusable assets created by team members will be managed here together.</p>
+                    <p>{t('团队成员生成的图片、视频和可复用资产都会统一管理在这里。', 'Images, videos, and reusable assets created by team members will be managed here together.')}</p>
                   </div>
                   <div className="row-actions">
                     <button className="secondary-button" onClick={() => setTeamInviteOpen((current) => !current)}>
-                      閭€璇锋垚鍛?                    </button>
-                    <button className="secondary-button" onClick={() => addStatus('Team invite link copied')}>
-                      澶嶅埗閾炬帴
+                      {t('邀请成员', 'Invite members')}
+                    </button>
+                    <button className="secondary-button" onClick={() => addStatus(t('团队邀请链接已复制', 'Team invite link copied'))}>
+                      {t('复制链接', 'Copy link')}
                     </button>
                     <button className="secondary-button danger-action" onClick={() => dissolveTeam(selectedTeam.id)}>
-                      瑙ｆ暎鍥㈤槦
+                      {t('解散团队', 'Dissolve team')}
                     </button>
                   </div>
                 </div>
 
                 {teamInviteOpen ? (
                   <div className="invite-dropdown">
-                    <strong>Invite members</strong>
+                    <strong>{t('邀请成员', 'Invite members')}</strong>
                     <code>{selectedTeam.inviteLink}</code>
-                    <span>Members join through your invite link after approval.</span>
+                    <span>{t('成员通过邀请链接申请加入，审核通过后进入团队。', 'Members join through your invite link after approval.')}</span>
                   </div>
                 ) : null}
 
                 <div className="team-stats">
                   <div>
                     <strong>{selectedTeam.creditsPool}</strong>
-                    <span>Credit pool</span>
+                    <span>{t('积分池', 'Credit pool')}</span>
                   </div>
                   <div>
                     <strong>{selectedTeam.creditsLeft}</strong>
-                    <span>鍓╀綑绉垎</span>
+                    <span>{t('剩余积分', 'Credits left')}</span>
                   </div>
                   <div>
                     <strong>{selectedTeam.usedCredits}</strong>
-                    <span>宸茬敤绉垎</span>
+                    <span>{t('已用积分', 'Used credits')}</span>
                   </div>
                   <div>
                     <strong>{selectedTeam.videoSecondsPool}</strong>
-                    <span>Video seconds pool</span>
+                    <span>{t('视频秒数池', 'Video seconds pool')}</span>
                   </div>
                   <div>
                     <strong>{selectedTeam.videoSecondsLeft}</strong>
-                    <span>鍓╀綑瑙嗛绉掓暟</span>
+                    <span>{t('剩余视频秒数', 'Video seconds left')}</span>
                   </div>
                   <div>
                     <strong>{selectedTeam.members}</strong>
-                    <span>鎴愬憳鏁伴噺</span>
+                    <span>{t('成员数量', 'Members')}</span>
                   </div>
                 </div>
 
@@ -2321,7 +2405,7 @@ function App() {
                               setPrompt(asset.prompt)
                             }}
                           >
-                            缁х画缂栬緫
+                            {t('继续编辑', 'Continue editing')}
                           </button>
                         </div>
                       </div>
@@ -2340,8 +2424,8 @@ function App() {
           <div className="modal-card membership-modal" onClick={(event) => event.stopPropagation()}>
             <div className="modal-header">
               <div>
-                <h3>Membership</h3>
-                <p>{currentUser?.credits ?? 0} 绉垎浣欓</p>
+                <h3>{t('会员中心', 'Membership')}</h3>
+                <p>{currentUser?.credits ?? 0} {t('积分余额', 'credits')}</p>
               </div>
               <button className="icon-button" onClick={() => setMembershipOpen(false)}>
                 <X size={16} />
@@ -2350,19 +2434,19 @@ function App() {
 
             <div className="pricing-switch">
               <button className={pricingAudience === 'personal' ? 'selected' : ''} onClick={() => setPricingAudience('personal')}>
-                涓汉浼氬憳
+                {t('个人会员', 'Personal')}
               </button>
               <button className={pricingAudience === 'team' ? 'selected' : ''} onClick={() => setPricingAudience('team')}>
-                鍥㈤槦浼氬憳
+                {t('团队会员', 'Team')}
               </button>
             </div>
 
             <div className="pricing-periods">
               {[
-                { id: 'single', label: '鍗曟湀璐拱' },
-                { id: 'monthly', label: '鎸夋湀' },
-                { id: 'quarterly', label: '瀛ｅ害' },
-                { id: 'yearly', label: '鍖呭勾' },
+                { id: 'single', label: t('单月购买', 'Single month') },
+                { id: 'monthly', label: t('按月', 'Monthly') },
+                { id: 'quarterly', label: t('季度', 'Quarterly') },
+                { id: 'yearly', label: t('包年', 'Yearly') },
               ].map((period) => (
                 <button key={period.id} className={billingPeriod === period.id ? 'selected' : ''} onClick={() => setBillingPeriod(period.id as typeof billingPeriod)}>
                   {period.label}
@@ -2379,10 +2463,10 @@ function App() {
                       <h3>{plan.name}</h3>
                       <strong>{plan.price}</strong>
                     </div>
-                    <p>{plan.credits} 绉垎</p>
-                    {plan.seats ? <span>{plan.seats} seats</span> : <span>Best for solo creators</span>}
+                    <p>{plan.credits} {t('积分', 'credits')}</p>
+                    {plan.seats ? <span>{plan.seats} {t('席位', 'seats')}</span> : <span>{t('适合个人创作者', 'Best for solo creators')}</span>}
                     <button className="generate-button active small" onClick={() => setSelectedPlanCode(plan.code)}>
-                      閫夋嫨濂楅
+                      {t('选择套餐', 'Choose plan')}
                     </button>
                   </article>
                 ))}
@@ -2392,10 +2476,10 @@ function App() {
               <div>
                 <h2>{selectedPlan.name}</h2>
                 <p>
-                  {selectedPlan.price} 路 {selectedPlan.credits} 绉垎 路 {billingPeriod}
+                  {selectedPlan.price} 路 {selectedPlan.credits} {t('积分', 'credits')} 路 {billingPeriodLabel}
                 </p>
               </div>
-              <button className="generate-button active">{paypalClientId ? '杩涘叆 PayPal 鏀粯' : '绛夊緟鎺ュ叆 PayPal'}</button>
+              <button className="generate-button active">{paypalClientId ? t('进入 PayPal 支付', 'Continue to PayPal') : t('等待接入 PayPal', 'Waiting for PayPal')}</button>
             </div>
           </div>
         </div>
@@ -2405,13 +2489,14 @@ function App() {
         <div className="dock-header">
           <div className="dock-mode-tabs">
             <button className={createMode === 'image' ? 'selected' : ''} onClick={() => setCreateMode('image')}>
-              鍥剧墖
+              {t('图片', 'Image')}
             </button>
             <button className={createMode === 'video' ? 'selected' : ''} onClick={() => setCreateMode('video')}>
-              瑙嗛
+              {t('视频', 'Video')}
             </button>
             <button className={createMode === 'human' ? 'selected' : ''} onClick={() => setCreateMode('human')}>
-              鏁板瓧浜?            </button>
+              {t('数字人', 'Digital Human')}
+            </button>
           </div>
           <button className="icon-button close-only" onClick={() => setFloatingComposerOpen(false)}>
             <X size={16} />
@@ -2429,15 +2514,16 @@ function App() {
         ) : null}
 
         <div className="dock-body">
-          <textarea value={templatePrompt} onChange={(event) => setTemplatePrompt(event.target.value)} placeholder="鎻忚堪浣犳兂璞＄殑鍐呭" />
+          <textarea value={templatePrompt} onChange={(event) => setTemplatePrompt(event.target.value)} placeholder={t('描述你想象的内容', 'Describe what you want to create')} />
           <div className="dock-actions">
             <label className="upload-chip">
               <Upload size={15} />
-              鍙傝€冨浘鐗?              <input type="file" accept="image/*,video/*,audio/*" multiple hidden onChange={handleReferenceUpload} />
+              {t('参考素材', 'Reference')}
+              <input type="file" accept="image/*,video/*,audio/*" multiple hidden onChange={handleReferenceUpload} />
             </label>
             <button className="upload-chip" onClick={() => setAssetPickerOpen(true)}>
               <FolderOpen size={15} />
-              璧勪骇
+              {t('资产', 'Assets')}
             </button>
             <button
               className="generate-button active small"
@@ -2452,14 +2538,15 @@ function App() {
                 })
               }}
             >
-              鍙戦€?            </button>
+              {t('发送', 'Send')}
+            </button>
           </div>
         </div>
       </div>
 
       {!floatingComposerOpen ? (
         <button className="floating-launcher" onClick={() => setFloatingComposerOpen(true)}>
-          鎻忚堪浣犳兂璞＄殑鍐呭
+          {t('描述你想象的内容', 'Describe what you want to create')}
         </button>
       ) : null}
 
@@ -2467,19 +2554,19 @@ function App() {
         <div className="modal-backdrop" onClick={() => setSettingsOpen(false)}>
           <div className="modal-card" onClick={(event) => event.stopPropagation()}>
             <div className="modal-header">
-              <h3>璐﹀彿璁剧疆</h3>
+              <h3>{t('账号设置', 'Account Settings')}</h3>
               <button className="icon-button" onClick={() => setSettingsOpen(false)}>
                 <X size={15} />
               </button>
             </div>
             <div className="form-grid">
               <div className="full profile-avatar-field">
-                <span>澶村儚</span>
+                <span>{t('头像', 'Avatar')}</span>
                 <label className="profile-avatar-upload">
                   <img src={profileDraft.avatar} alt={profileDraft.name || 'avatar'} />
                   <div className="profile-avatar-copy">
-                    <strong>涓婁紶澶村儚</strong>
-                    <small>鏀寔 JPG銆丳NG銆乄ebP</small>
+                    <strong>{t('上传头像', 'Upload avatar')}</strong>
+                    <small>{t('支持 JPG、PNG、WebP', 'Supports JPG, PNG, WebP')}</small>
                   </div>
                   <input
                     type="file"
@@ -2496,24 +2583,25 @@ function App() {
                 </label>
               </div>
               <label>
-                鍚嶇О
+                {t('名称', 'Name')}
                 <input value={profileDraft.name} onChange={(event) => setProfileDraft((current) => ({ ...current, name: event.target.value }))} />
               </label>
               <label className="full">
-                绠€浠?                <textarea value={profileDraft.bio} onChange={(event) => setProfileDraft((current) => ({ ...current, bio: event.target.value }))} />
+                {t('简介', 'Bio')}
+                <textarea value={profileDraft.bio} onChange={(event) => setProfileDraft((current) => ({ ...current, bio: event.target.value }))} />
               </label>
               <div className="full social-link-editor">
                 <div className="section-row social-link-header">
-                  <strong>Social and website links</strong>
+                  <strong>{t('社交和网站链接', 'Social and website links')}</strong>
                   <div className="row-actions social-link-actions">
                     <button type="button" className="secondary-button" onClick={() => addProfileSocial('Instagram')}>
-                      娣诲姞 Instagram
+                      {t('添加 Instagram', 'Add Instagram')}
                     </button>
                     <button type="button" className="secondary-button" onClick={() => addProfileSocial('WhatsApp')}>
-                      娣诲姞 WhatsApp
+                      {t('添加 WhatsApp', 'Add WhatsApp')}
                     </button>
                     <button type="button" className="secondary-button" onClick={() => addProfileSocial('Website')}>
-                      娣诲姞缃戠珯
+                      {t('添加网站', 'Add Website')}
                     </button>
                   </div>
                 </div>
@@ -2522,7 +2610,7 @@ function App() {
                     <div key={item.label + '-' + index} className="social-link-row">
                       <input
                         value={item.label}
-                        placeholder="骞冲彴鍚嶇О"
+                        placeholder={t('平台名称', 'Platform name')}
                         onChange={(event) => updateProfileSocial(index, 'label', event.target.value)}
                       />
                       <input
@@ -2530,7 +2618,7 @@ function App() {
                         placeholder="https://"
                         onChange={(event) => updateProfileSocial(index, 'url', event.target.value)}
                       />
-                      <button type="button" className="icon-button" onClick={() => removeProfileSocial(index)} aria-label="鍒犻櫎閾炬帴">
+                      <button type="button" className="icon-button" onClick={() => removeProfileSocial(index)} aria-label={t('删除链接', 'Delete link')}>
                         <Trash2 size={15} />
                       </button>
                     </div>
@@ -2538,12 +2626,13 @@ function App() {
                 </div>
                 <button type="button" className="secondary-button social-link-add" onClick={() => addProfileSocial()}>
                   <Plus size={15} />
-                  鎵嬪姩娣诲姞涓€鏉￠摼鎺?                </button>
+                  {t('手动添加一条链接', 'Add custom link')}
+                </button>
               </div>
             </div>
             <div className="modal-footer">
               <button className="generate-button active small" onClick={saveProfileSettings}>
-                淇濆瓨
+                {t('保存', 'Save')}
               </button>
             </div>
           </div>
@@ -2554,7 +2643,7 @@ function App() {
           <div className="modal-card auth-card" onClick={(event) => event.stopPropagation()}>
             <div className="auth-brand">
               <Bot size={20} />
-              <strong>CreatorGrid Access</strong>
+              <strong>{t('账号访问', 'CreatorGrid Access')}</strong>
             </div>
             <div className="pricing-switch auth-tabs">
               <button
@@ -2564,7 +2653,7 @@ function App() {
                   setAuthError('')
                 }}
               >
-                鐧诲綍
+                {t('登录', 'Log in')}
               </button>
               <button
                 className={authTab === 'signup' ? 'selected' : ''}
@@ -2573,16 +2662,16 @@ function App() {
                   setAuthError('')
                 }}
               >
-                娉ㄥ唽
+                {t('注册', 'Sign up')}
               </button>
             </div>
             <div className="form-grid">
               <label className="full">
-                閭
+                {t('邮箱', 'Email')}
                 <input value={authForm.email} onChange={(event) => setAuthForm((current) => ({ ...current, email: event.target.value }))} />
               </label>
               <label className="full">
-                瀵嗙爜
+                {t('密码', 'Password')}
                 <input
                   type="password"
                   value={authForm.password}
@@ -2591,7 +2680,7 @@ function App() {
               </label>
               {authTab === 'signup' ? (
                 <label className="full">
-                  纭瀵嗙爜
+                  {t('确认密码', 'Confirm password')}
                   <input
                     type="password"
                     value={authForm.confirmPassword}
@@ -2603,10 +2692,10 @@ function App() {
             {authError ? <div className="error-note">{authError}</div> : null}
             <div className="modal-footer stacked">
               <button className="generate-button active" onClick={() => void handleLogin()}>
-                {authLoading ? '澶勭悊涓?..' : authTab === 'login' ? '鐧诲綍' : '鐩存帴娉ㄥ唽'}
+                {authLoading ? t('处理中...', 'Processing...') : authTab === 'login' ? t('登录', 'Log in') : t('直接注册', 'Create account')}
               </button>
               <button className="secondary-button" onClick={() => void handleGoogleLogin()}>
-                Google 鐧诲綍
+                {t('Google 登录', 'Continue with Google')}
               </button>
             </div>
           </div>
@@ -2617,14 +2706,14 @@ function App() {
         <div className="modal-backdrop" onClick={() => setPublishOpen(false)}>
           <div className="modal-card" onClick={(event) => event.stopPropagation()}>
             <div className="modal-header">
-              <h3>鍒嗕韩浣滃搧</h3>
+              <h3>{t('分享作品', 'Share Asset')}</h3>
               <button className="icon-button" onClick={() => setPublishOpen(false)}>
                 <X size={15} />
               </button>
             </div>
             <div className="form-grid">
               <label className="full">
-                鏍囬
+                {t('标题', 'Title')}
                 <input value={publishDraft.title} onChange={(event) => setPublishDraft((current) => ({ ...current, title: event.target.value }))} />
               </label>
               <label className="full">
@@ -2635,11 +2724,11 @@ function App() {
                 />
               </label>
               <label className="full">
-                鍒嗙被
+                {t('分类', 'Category')}
                 <select value={publishDraft.category} onChange={(event) => setPublishDraft((current) => ({ ...current, category: event.target.value }))}>
-                  {imageCategories.slice(1).map((category) => (
-                    <option key={category} value={category}>
-                      {category}
+                  {imageCategoryOptions.slice(1).map((category) => (
+                    <option key={category.id} value={category.id}>
+                      {category.label}
                     </option>
                   ))}
                 </select>
@@ -2647,7 +2736,8 @@ function App() {
             </div>
             <div className="modal-footer">
               <button className="generate-button active small" onClick={() => void publishAsset()}>
-                鍒嗕韩鍒伴椤?              </button>
+                {t('分享到首页', 'Share to homepage')}
+              </button>
             </div>
           </div>
         </div>
@@ -2657,7 +2747,7 @@ function App() {
         <div className="modal-backdrop" onClick={() => setAssetPickerOpen(false)}>
           <div className="modal-card asset-picker" onClick={(event) => event.stopPropagation()}>
             <div className="modal-header">
-              <h3>选择素材</h3>
+              <h3>{t('选择素材', 'Choose Asset')}</h3>
               <button className="icon-button" onClick={() => setAssetPickerOpen(false)}>
                 <X size={15} />
               </button>
@@ -2689,7 +2779,7 @@ function App() {
 
             <div className="modal-footer">
               <label className="generate-button active small">
-                本地上传
+                {t('本地上传', 'Upload local')}
                 <input
                   type="file"
                   hidden
@@ -2712,20 +2802,20 @@ function App() {
         <div className="modal-backdrop" onClick={() => setCreateTeamOpen(false)}>
           <div className="modal-card" onClick={(event) => event.stopPropagation()}>
             <div className="modal-header">
-              <h3>鍒涘缓鍥㈤槦</h3>
+              <h3>{t('创建团队', 'Create Team')}</h3>
               <button className="icon-button" onClick={() => setCreateTeamOpen(false)}>
                 <X size={15} />
               </button>
             </div>
             <div className="form-grid">
               <label className="full">
-                鍥㈤槦鍚嶅瓧
-                <input value={draftTeamName} onChange={(event) => setDraftTeamName(event.target.value)} placeholder="杈撳叆鍥㈤槦鍚嶇О" />
+                {t('团队名字', 'Team name')}
+                <input value={draftTeamName} onChange={(event) => setDraftTeamName(event.target.value)} placeholder={t('输入团队名称', 'Enter team name')} />
               </label>
             </div>
             <div className="modal-footer">
               <button className="generate-button active small" onClick={createTeam}>
-                鍒涘缓
+                {t('创建', 'Create')}
               </button>
             </div>
           </div>
@@ -2742,19 +2832,20 @@ function Picker(props: {
   open: boolean
   onToggle: () => void
   onSelect: (value: string) => void
+  formatOption?: (value: string) => string
 }) {
   return (
     <div className="picker">
       <button className="picker-trigger" onClick={props.onToggle}>
         <span>{props.label}</span>
-        <strong>{props.value}</strong>
+        <strong>{props.formatOption ? props.formatOption(props.value) : props.value}</strong>
         <ChevronDown size={15} />
       </button>
       {props.open ? (
         <div className="picker-menu">
           {props.options.map((option) => (
             <button key={option} onClick={() => props.onSelect(option)}>
-              {option}
+              {props.formatOption ? props.formatOption(option) : option}
             </button>
           ))}
         </div>
@@ -2865,8 +2956,8 @@ function mapSeedanceAsset(item: SeedanceAssetRow): AssetItem {
 function inferCategory(text: string, mode: CreateMode) {
   const source = text.toLowerCase()
   if (mode === 'video') return source.includes('digital') || source.includes('presenter') ? 'Digital Human' : 'Product Ad'
-  if (source.includes('anime') || source.includes('game')) return '鍔ㄦ极娓告垙'
-  if (source.includes('fashion') || source.includes('model')) return 'AI 妯＄壒'
+  if (source.includes('anime') || source.includes('game')) return '动漫游戏'
+  if (source.includes('fashion') || source.includes('model')) return 'AI 模特'
   if (source.includes('product') || source.includes('ecommerce') || source.includes('???')) return 'Ecommerce Product'
   return 'Design Graphic'
 }
